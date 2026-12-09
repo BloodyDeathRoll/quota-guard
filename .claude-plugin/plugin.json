@@ -1,0 +1,7 @@
+{
+  "name": "quota-guard",
+  "version": "0.1.0",
+  "description": "Keeps multi-agent Claude Code runs intact across usage limits: records every subagent result, resumes interrupted agents instead of restarting them, and resumes sessions whose process died before the limit reset.",
+  "license": "MIT",
+  "keywords": ["usage-limit", "quota", "resume", "subagents", "hooks"]
+}
